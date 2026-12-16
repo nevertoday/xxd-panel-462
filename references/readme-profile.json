@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 462｜Overlapping Line Mesh: keeps the photograph above and turns the subject and spatial structure below into interlocking slabs and thin rods on a cool grey-white ground, woven only from ruled hard-pen lines, cross-hatched meshes and overlapping line colours taken from the photo, saturated hues held by black lines, with no filled colour planes. A heavy black ground line runs across as a plinth; the main cluster towers left of centre and bleeds off the left with that line, lower blocks and thin vertical rods balance the right, and the top, bottom and right stay clear, drawing and empty space roughly equal, with nothing decorative and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-462 or asks for a constructivist line mesh, wireframe slabs, ruled hard-pen hatching or a heavy black ground line from a photo.",
+  "short_description": "线网透叠：把照片主体收成板片和细杆，用多色线网立在粗黑地平线上",
+  "zh-CN": {
+    "name": "线网透叠",
+    "tagline": "把照片主体收成板片和细杆，用多色线网立在粗黑地平线上。",
+    "look": "上半留着原照片，主体、空间结构和真实光影都在，这里不加字。下半把它们收成穿插叠合、拔地而起的板片和细杆，立在冷灰白底上；体块不填色面，体积只由疏密不一的彩色线网织出，直尺硬笔线、交叉线网和多色套线前后透明穿插，线色取自照片，饱和线色收着使用，黑线压住骨架，画面偏亮，交织的线色看着明快、爽朗、克制。低视平线看过去，粗黑地平线横贯全幅当作基座，主簇偏左高耸，和地平线一起从左边出血，右侧用低矮体块和细竖杆配重；上边、下边和右边留出页边，图形不碰边，画面和留白大致相当，地平线下面的空带比上面的天头更宽，空白里不加装饰，也不写任何字。",
+    "traits": [
+      "多色线网透叠",
+      "板片与细杆",
+      "黑线压骨",
+      "粗黑地平线",
+      "冷灰白底与左侧重簇"
+    ],
+    "good": [
+      "体块清楚的建筑和风景：一座山和几间小屋、一段白楼梯、一面混凝土墙",
+      "轮廓清楚、能立起来的单个主体：一只狗、一棵仙人掌、一只甜筒、一个摩天轮",
+      "能收成板片和竖杆的器物：一叠木环、一把折椅、一辆自行车"
+    ],
+    "poor": [
+      "想要填色面、实心剪影，或把下半画成清晰照片的需求",
+      "想在空白处加装饰、加文字，或把主簇摆到画面正中的需求",
+      "没有清楚体块的画面：一团雾、满地细碎的东西、挤在一起的许多人"
+    ]
+  },
+  "en": {
+    "name": "Overlapping Line Mesh",
+    "tagline": "Turns the subject into slabs and thin rods of overlapping coloured line mesh on a black ground line.",
+    "look": "The upper half keeps the photograph: the subject, the space and the real light stay, and no words are added. The lower half turns them into interlocking slabs and thin rods that rise from a cool grey-white ground; the masses have no filled colour, and the volume is woven only from coloured line meshes of uneven density, ruled hard-pen lines and overlapping colour layers that show through one another, with the hues taken from the photograph, the saturated line colours kept tight and braced by black lines, the page light, and the interwoven lines reading as bright, crisp and restrained. From a low eye level, a heavy black ground line runs across as a plinth, the main cluster towers on the left and bleeds off that edge together with the line, and lower blocks with thin vertical rods balance the right; the top, bottom and right keep a margin the drawing does not touch, drawing and empty space are roughly equal, the empty band under the line is wider than the room above, and the blanks hold no decoration and no lettering.",
+    "traits": [
+      "Overlapping multicolour line mesh",
+      "Slabs and thin rods",
+      "Black lines as the structure",
+      "Heavy black ground line",
+      "Cool grey-white ground, mass to the left"
+    ],
+    "good": [
+      "A building or landscape with clear masses: a mountain with huts, a white staircase, a concrete wall",
+      "A single subject with a clear outline that can stand up: a dog, a cactus, an ice-cream cone, a ferris wheel",
+      "An object that can become slabs and upright rods: a stack of wooden arches, a folding chair, a bicycle"
+    ],
+    "poor": [
+      "Requests for filled colour, a solid silhouette, or a clear photograph in the lower half",
+      "Requests to decorate the blanks, add lettering, or place the main cluster in the centre",
+      "A picture with no clear mass: a bank of fog, a scatter of tiny things, a crowd packed together"
+    ]
+  },
+  "ja": {
+    "name": "透かし線網",
+    "tagline": "写真の主体を板と細い棒にまとめ、色の線網を透かして太い黒の地平線の上に立たせます。",
+    "look": "上半分は元の写真のままで、主体と空間、本物の光が残り、文字は加えません。下半分ではそれらを、冷たい灰白色の地からまっすぐ立ち上がる板と細い棒にまとめ、互いをくぐらせて重ねます。塊に色面は塗らず、疎密の違う色の線網と、定規で引いた硬筆の線、重なる色線の透かしだけで体積を織り、色は写真から取り、飽和した線色は絞って黒線が骨として支え、画面は明るく、混ざって見える色は明快で爽やかに抑えられています。低い視線で見ると、太い黒の地平線が台座のように横切り、主な塊は左に高く集まり、地平線とともに左端から切れ、右は低い塊と細い縦棒で釣り合い、上と下と右には余白が残り、図は縁に触れず、図と空きはおおよそ釣り合い、地平線の下の空きは上より広く、空白に飾りも文字もありません。",
+    "traits": [
+      "透かし重なる多色の線網",
+      "板と細い棒",
+      "骨になる黒線",
+      "太い黒の地平線",
+      "冷たい灰白の地と左の主塊"
+    ],
+    "good": [
+      "塊の分かる建物や風景：小屋の点在する山、白い階段、コンクリートの壁",
+      "輪郭がはっきりして立てられる単体：犬、サボテン、ソフトクリーム、観覧車",
+      "板と縦の棒にまとめられる器物：木のアーチの積み重ね、折りたたみ椅子、自転車"
+    ],
+    "poor": [
+      "色面を塗る、実心のシルエットにする、下半分を鮮明な写真にしたい場合",
+      "空白に飾りや文字を足したい、主な塊を中央に置きたい場合",
+      "はっきりした塊がない画面：霧の一団、細かい物の散らばり、密集した人混み"
+    ]
+  },
+  "ko": {
+    "name": "겹친 선망",
+    "tagline": "사진의 주체를 판과 가는 막대로 모아, 색 선망을 겹쳐 굵은 검은 지평선 위에 세웁니다.",
+    "look": "위쪽은 원래 사진 그대로라 주체와 공간, 실제 빛이 남고 글자는 더하지 않습니다. 아래쪽은 그것을 차고 옅은 회색 흰 바닥에서 곧게 일어서는 판과 가는 막대로 줄여, 서로 끼우고 겹칩니다. 덩어리에는 색면을 칠하지 않고, 성글고 촘촘한 색 선망과 자로 그은 경필 선, 앞뒤로 비쳐 겹치는 색선만으로 부피를 짜며, 색은 사진에서 가져오고, 선명한 선색은 아껴 쓰며 검은 선이 뼈대를 받치고, 화면은 밝으며, 섞여 보이는 선색은 맑고 시원하며 절제되어 있습니다. 낮은 눈높이에서 보면 굵은 검은 지평선이 받침처럼 가로지르고, 주요 덩어리는 왼쪽으로 높이 솟아 지평선과 함께 왼쪽 끝으로 잘리며, 오른쪽은 낮은 덩어리와 가는 세로 막대가 균형을 맞추고, 위와 아래와 오른쪽에는 여백이 남고, 그림은 가장자리에 닿지 않으며, 그림과 빈칸은 대체로 비슷하고, 지평선 아래의 빈칸이 위보다 넓으며, 빈칸에는 장식도 글자도 없습니다.",
+    "traits": [
+      "겹쳐 비치는 다색 선망",
+      "판과 가는 막대",
+      "뼈대가 되는 검은 선",
+      "굵은 검은 지평선",
+      "차가운 회백 바닥과 왼쪽 덩어리"
+    ],
+    "good": [
+      "덩어리가 분명한 건물과 풍경: 오두막이 있는 산, 흰 계단, 콘크리트 벽",
+      "윤곽이 분명하고 일어설 수 있는 하나의 주체: 개, 선인장, 아이스크림 콘, 대관람차",
+      "판과 세로 막대로 모을 수 있는 물건: 나무 아치 쌓기, 접이식 의자, 자전거"
+    ],
+    "poor": [
+      "색면을 칠하거나, 속이 찬 실루엣으로 만들거나, 아래쪽을 선명한 사진으로 그리고 싶은 경우",
+      "빈칸에 장식이나 글자를 넣거나, 주요 덩어리를 한가운데 두고 싶은 경우",
+      "분명한 덩어리가 없는 화면: 안개 한 덩이, 잘게 흩어진 것들, 빽빽한 사람들"
+    ]
+  },
+  "ar": {
+    "name": "شبكة الخطوط الشفافة",
+    "tagline": "يحوّل عنصر الصورة إلى ألواح وقضبان رفيعة من خطوط ملونة متراكبة، قائمة على خط أرض أسود غليظ.",
+    "look": "يبقى النصف الأعلى الصورة الأصلية، بما فيها العنصر والمكان والضوء الحقيقي، ومن دون كلمات تُضاف. يختزل النصف الأسفل ذلك إلى ألواح وقضبان رفيعة تتداخل وترتفع من أرضية رمادية بيضاء باردة؛ لا تحمل الكتل مساحات لون مصمتة، ويُنسج حجمها من شبكات خطوط ملونة تتفاوت كثافتها، وخطوط قلم صلب مرسومة بالمسطرة، وطبقات لون متراكبة تشفّ بعضها عن بعض، وتُؤخذ الألوان من الصورة، وتُستخدم الألوان الخطية المشبعة بقلة وتسندها خطوط سوداء، وتبقى الصفحة مضيئة، فيُقرأ اختلاط الخطوط مشرقاً ومنعشاً ومتحفظاً. من مستوى نظر منخفض، يمتد خط أرض أسود غليظ كقاعدة، وترتفع الكتلة الرئيسية إلى اليسار وتخرج مع خط الأرض عن الحافة اليسرى، ويوازن اليمين كتل أدنى وقضبان رأسية رفيعة؛ تبقى الهوامش العلوية والسفلية واليمنى خالية ولا يلمسها الرسم، ويتقارب الرسم والفراغ، ويكون الفراغ تحت خط الأرض أوسع من الفراغ أعلاه، ولا يُضاف إلى الفراغ زخرف ولا كتابة.",
+    "traits": [
+      "شبكة خطوط ملونة متراكبة شفافة",
+      "ألواح وقضبان رفيعة",
+      "خطوط سوداء كهيكل",
+      "خط أرض أسود غليظ",
+      "أرضية رمادية بيضاء وكتلة إلى اليسار"
+    ],
+    "good": [
+      "مبنى أو منظر بكتل واضحة: جبل مع أكواخ، درج أبيض، جدار خرساني",
+      "عنصر واحد واضح المحيط يمكن أن ينهض: كلب، صبّار، مخروط آيس كريم، عجلة دوارة",
+      "شيء يمكن جمعه في ألواح وقضبان قائمة: أقواس خشبية مكدسة، كرسي قابل للطي، دراجة"
+    ],
+    "poor": [
+      "طلب مساحات لون مصمتة، أو صورة ظلية مملوءة، أو صورة واضحة في النصف الأسفل",
+      "طلب زخرفة في الفراغ، أو إضافة كتابة، أو وضع الكتلة الرئيسية في الوسط",
+      "صورة بلا كتلة واضحة: ضباب كثيف، أشياء دقيقة مبعثرة، حشد متلاصق"
+    ]
+  }
+}
